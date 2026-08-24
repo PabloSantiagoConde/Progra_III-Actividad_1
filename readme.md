@@ -29,9 +29,3 @@ La página incluye una descripción de la arepa Reina Pepiada, una lista de ingr
 4. `git push -u origin main`: subir el primer commit a GitHub y vincular la rama local con la remota.
 5. `git push`: subir cambios posteriores.
 6. `git pull`: traer cambios del repositorio remoto antes de comenzar a trabajar.
-
-## Próximas mejoras
-
-- Corregir las tildes en “a continuación” y “Preparación”.
-- Dejar menos texto resaltado con `mark` para una lectura más clara.
-- Aplicar CSS en futuras clases para agregar colores, fondo, tipografía y organización visual.
